@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Movies - Moshe & Yshay</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://image.tmdb.org" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">🎬 Movies</h1>
+    <nav class="nav">
+      <a href="#/" data-link>דף הבית</a>
+      <a href="#/trending" data-link>טרנדינג</a>
+      <a href="#/favorites" data-link>מועדפים</a>
+      <a href="#/search" data-link>חיפוש מתקדם</a>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- התוכן הדינמי ייכנס לכאן -->
+  </main>
+
+  <template id="loader-tpl">
+    <div class="loader" aria-live="polite" aria-busy="true">טוען…</div>
+  </template>
+
+  <footer class="footer">
+    <small>בנוי עם TMDb API — פרויקט ונילה JS</small>
+  </footer>
+
+<script src="./bundle.js?v=2"></script> <!-- הוספתי ?v=2 לביטול מטמון -->
+  <!-- לפיתוח ללא Webpack אפשר להחליף ל:  <script type="module" src="../src/main.js"></script> -->
+</body>
+</html>
